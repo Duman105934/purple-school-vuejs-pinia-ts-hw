@@ -14,7 +14,7 @@
 body {
 	background              : var(--color-background);
 	color                   : var(--color-text);
-	font-family             : 'Alegreya Sans, Alegreya', sans-serif;
+	font-family             : 'Alegreya', 'Alegreya Sans', sans-serif;
 	-webkit-font-smoothing  : antialiased;
 	min-height              : 100vh;
 	-moz-osx-font-smoothing : grayscale;
