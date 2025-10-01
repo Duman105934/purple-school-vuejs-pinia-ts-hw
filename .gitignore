@@ -28,3 +28,9 @@ coverage
 *.sw?
 
 *.tsbuildinfo
+
+public/*.png
+public/*.jpg
+public/*.jpeg
+public/*.gif
+public/*.webp

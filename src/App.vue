@@ -1,14 +1,13 @@
-<script setup lang="ts">
-
+<script lang="ts" setup>
+import MeditationsList from '@/components/MeditationsList.vue'
 </script>
 
 <template>
-<div>
-  <nav>Menu</nav>
-  <main>Main content</main>
-</div>
+  <div>
+    <div>
+      <MeditationsList />
+    </div>
+  </div>
 </template>
 
-<style scoped>
-
-</style>
+<style scoped></style>

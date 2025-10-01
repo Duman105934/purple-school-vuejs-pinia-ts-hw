@@ -1,7 +1,8 @@
 :root {
-	--color-background : #253334;
-	--color-card-text  : #000000;
-	--color-text       : #FFFFFF;
+	--color-background       : #253334;
+	--color-card-text        : #000000;
+	--color-text             : #FFFFFF;
+	--color-text-transparent : rgba(255, 255, 255, 0.50);;
 }
 
 *,
@@ -16,6 +17,8 @@ body {
 	color                   : var(--color-text);
 	font-family             : 'Alegreya', 'Alegreya Sans', sans-serif;
 	-webkit-font-smoothing  : antialiased;
+	margin                  : 0 auto;
+	max-width               : 1280px;
 	min-height              : 100vh;
 	-moz-osx-font-smoothing : grayscale;
 	text-rendering          : optimizeLegibility;

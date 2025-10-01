@@ -1,39 +1,27 @@
-# purple-school-vuejs-pinia-ts-hw
+# Типы компонентов
 
-This template should help get you started developing with Vue 3 in Vite.
+* AppLayout – общий каркас приложения (header, sidebar, main).
+* Header / Navbar – верхняя панель (логотип, меню, кнопки профиля, поиск).
+* Footer – нижняя панель (копирайт, ссылки, контакты).
+* Sidebar / Drawer – боковая панель меню или корзины (обычно на всю высоту, шириной 20–25% экрана).
+* Card – карточка для отображения блока информации (товар, статья, профиль).
+* Modal / Dialog – всплывающее окно для подтверждений или форм.
+* Button – кнопка действия (primary, secondary, icon).
+* Input / TextField – поле ввода текста.
+* Select / Dropdown – выпадающий список.
+* Table / DataGrid – таблица для отображения данных.
+* Form – форма с полями и валидацией.
+* Toast / Notification – небольшое уведомление в углу экрана.
+* Tooltip – подсказка при наведении.
+* Tabs – переключение вкладок.
+* Breadcrumbs – навигационная цепочка.
+* Pagination – постраничная навигация.
+* Avatar – иконка/фото пользователя.
+* Chip / Tag – маленький элемент-ярлык (категория, статус).
+* Accordion – раскрывающийся список (FAQ, категории).
+* Spinner / Loader – индикатор загрузки.
 
-## Recommended IDE Setup
-
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+📌 Обычно их делят так:
+* Layout-компоненты (каркас: AppLayout, Header, Footer, Sidebar).
+* UI-базовые (Button, Input, Select, Modal).
+* Составные (Form, Card, Table, Tabs).
