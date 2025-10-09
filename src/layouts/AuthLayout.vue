@@ -1,5 +1,14 @@
-<script setup lang="ts"></script>
+<script lang="ts" setup></script>
 
-<template></template>
+<template>
+  <div class="auth">
+    <RouterView />
+  </div>
+</template>
 
-<style scoped></style>
+<style scoped>
+.auth {
+  min-height: 100vh;
+  background: url('/bg-img.png') center/cover no-repeat var(--color-background);
+}
+</style>

@@ -1,12 +1,7 @@
 import { createRouter, createWebHistory, type RouteRecordRaw } from 'vue-router'
 import AppLayout from '@/layouts/AppLayout.vue'
 
-const routes: Array<RouteRecordRaw> = [
-  {
-    // Любой не найденный путь приведет к NotFound
-    path: '/:pathMatch(.*)*',
-    redirect: 'notFound',
-  },
+const index: Array<RouteRecordRaw> = [
   {
     path: '/',
     name: 'main',
@@ -15,42 +10,47 @@ const routes: Array<RouteRecordRaw> = [
       {
         path: 'meditation',
         name: 'meditation',
-        component: () => import('./pages/Meditation.vue'),
+        component: () => import('@/pages/Meditation.vue'),
       },
       {
         path: 'statistic',
         name: 'statistic',
-        component: () => import('./pages/Statistic.vue'),
+        component: () => import('../pages/Statistic.vue'),
       },
     ],
   },
   {
     path: '/auth',
     name: 'auth',
-    component: () => import('./layouts/AuthLayout.vue'),
+    component: () => import('@/layouts/AuthLayout.vue'),
     children: [
       {
         path: 'login',
         name: 'login',
-        component: () => import('./pages/Login.vue'),
+        component: () => import('@/pages/Login.vue'),
       },
       {
         path: 'signup',
         name: 'signup',
-        component: () => import('./pages/Signup.vue'),
+        component: () => import('@/pages/Signup.vue'),
       },
     ],
   },
   {
-    path: 'notFound',
-    name: 'notFound',
-    component: () => import('./pages/NotFound.vue'),
+    path: '/not-found',
+    name: 'not-found',
+    component: () => import('@/pages/NotFound.vue'),
+  },
+  {
+    // Любой не найденный путь приведет к NotFound
+    path: '/:pathMatch(.*)*',
+    redirect: { name: 'main' },
   },
 ]
 
 const router = createRouter({
   history: createWebHistory(),
-  routes,
+  routes: index,
 })
 
 export default router
