@@ -25,6 +25,11 @@ const index: Array<RouteRecordRaw> = [
     component: () => import('@/layouts/AuthLayout.vue'),
     children: [
       {
+        path: '',
+        name: 'welcome',
+        component: () => import('@/pages/AuthWelcome.vue'),
+      },
+      {
         path: 'login',
         name: 'login',
         component: () => import('@/pages/Login.vue'),

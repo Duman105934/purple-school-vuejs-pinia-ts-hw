@@ -10,6 +10,5 @@
   width: 100%;
   height: 100%;
   margin: 0 auto;
-  padding-inline: 16px;
 }
 </style>
