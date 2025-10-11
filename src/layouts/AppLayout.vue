@@ -1,5 +1,4 @@
 <script lang="ts" setup>
-import SideBar from '@/components/side-bar/SideBar.vue'
 import NavBar from '@/components/nav-bar/NavBar.vue'
 </script>
 
@@ -7,7 +6,6 @@ import NavBar from '@/components/nav-bar/NavBar.vue'
   <div class="app">
     <NavBar />
     <main class="main">
-      <SideBar />
       <RouterView />
     </main>
   </div>
@@ -20,6 +18,7 @@ import NavBar from '@/components/nav-bar/NavBar.vue'
 }
 .main {
   display: flex;
+  margin-top: 47px;
   gap: 100px;
 }
 </style>

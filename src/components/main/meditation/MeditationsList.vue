@@ -1,7 +1,8 @@
 <script lang="ts" setup>
-import MeditationCard from '@/components/main/MeditationCard.vue'
+import MeditationCard from '@/components/main/meditation/MeditationCard.vue'
 import { useMeditationsListStore } from '@/stores/meditations.store.ts'
 import { onMounted } from 'vue'
+import SideBar from '@/components/side-bar/SideBar.vue'
 
 const store = useMeditationsListStore()
 
@@ -11,6 +12,7 @@ onMounted(() => {
 </script>
 
 <template>
+  <SideBar />
   <div class="meditation-cards">
     <MeditationCard
       v-for="item in store.meditationsList.data.meditations"

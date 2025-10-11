@@ -1,0 +1,1 @@
+export const bearer_token = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NjA0NTYwNTIsInVzZXJfaWQiOjEsInVzZXJuYW1lIjoidXNlcjEifQ.FbGKPib1hiIPkWBvzeoSKNAOMM9Gg3MOjiBXVfZI5NI'

@@ -11,7 +11,7 @@ export const useFeelingStore = defineStore('feeling', () => {
     {
       icon: IconFeelingCalm,
       label: 'Спокойное',
-      isActive: false,
+      isActive: true,
     },
     {
       icon: IconFeelingRelax,

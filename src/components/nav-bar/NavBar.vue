@@ -17,7 +17,8 @@ import NavMenu from '@/components/nav-bar/NavMenu.vue'
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 166px;
+  height: 92px;
+  margin-top: 47px;
 }
 .logo {
   margin-left: 59px;

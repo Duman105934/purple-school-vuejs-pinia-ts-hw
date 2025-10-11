@@ -1,4 +1,4 @@
-<script setup lang="ts">
+<script lang="ts" setup>
 import IconMeditation from '@/components/icons/navbar/IconMeditation.vue'
 import IconExit from '@/components/icons/navbar/IconExit.vue'
 import IconStatistic from '@/components/icons/navbar/IconStatistic.vue'
@@ -13,7 +13,7 @@ import IconStatistic from '@/components/icons/navbar/IconStatistic.vue'
       </RouterLink>
     </li>
 
-    <li class="menu-sep" aria-hidden="true"></li>
+    <li aria-hidden="true" class="menu-sep"></li>
 
     <li class="menu-item">
       <RouterLink :to="{ name: 'statistic' }" active-class="active" class="menu-link">
@@ -22,7 +22,7 @@ import IconStatistic from '@/components/icons/navbar/IconStatistic.vue'
       </RouterLink>
     </li>
 
-    <li class="menu-sep" aria-hidden="true"></li>
+    <li aria-hidden="true" class="menu-sep"></li>
 
     <li class="menu-item">
       <RouterLink :to="{ name: 'auth' }" active-class="active" class="menu-link">
@@ -36,6 +36,7 @@ import IconStatistic from '@/components/icons/navbar/IconStatistic.vue'
 <style scoped>
 .menu {
   display: flex;
+  align-items: center;
 }
 
 .menu-item {

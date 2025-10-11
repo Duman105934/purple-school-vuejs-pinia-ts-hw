@@ -10,12 +10,12 @@ const index: Array<RouteRecordRaw> = [
       {
         path: 'meditation',
         name: 'meditation',
-        component: () => import('@/pages/Meditation.vue'),
+        component: () => import('@/pages/MainMeditation.vue'),
       },
       {
         path: 'statistic',
         name: 'statistic',
-        component: () => import('../pages/Statistic.vue'),
+        component: () => import('../pages/MainStatistic.vue'),
       },
     ],
   },

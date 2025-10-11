@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import MeditationsList from '@/components/main/MeditationsList.vue'
+import MeditationsList from '@/components/main/meditation/MeditationsList.vue'
 </script >
 
 <template>
