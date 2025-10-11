@@ -1,16 +1,16 @@
 <script lang="ts" setup>
-import type { Component } from 'vue'
+import type { IFeelingIcon } from '@/interfaces/feelingIcon.interface.ts'
 
-const { icon, label } = defineProps<{
-  icon: Component
-  label: string
+const { icon, label, isActive } = defineProps<IFeelingIcon>()
+const emit = defineEmits<{
+  (e: 'select'): void
 }>()
 </script>
 
 <template>
   <div>
     <div class="icon">
-      <div class="icon-bg">
+      <div class="icon-bg" :class="{active: isActive}" @click="emit('select')">
         <Component :is="icon" />
       </div>
       <span class="icon-label">{{ label }}<slot /></span>
@@ -25,6 +25,10 @@ const { icon, label } = defineProps<{
   align-items: center;
   justify-content: center;
   cursor: pointer;
+}
+
+.icon-bg.active {
+  background: #69b09c;
 }
 
 .icon-bg {

@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import router from '@/router'
-import ButtonText from '@/components/ButtonText.vue'
-import InputForm from '@/components/InputForm.vue'
+import ButtonText from '@/components/button/ButtonText.vue'
+import InputForm from '@/components/auth/InputForm.vue'
 
 function goMain() {
   router.push({ name: 'main' })

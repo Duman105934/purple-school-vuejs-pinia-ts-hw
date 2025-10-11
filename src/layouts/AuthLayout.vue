@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import IconLogo from '@/components/IconLogo.vue'
+import IconLogo from '@/components/nav-bar/IconLogo.vue'
 </script>
 
 <template>

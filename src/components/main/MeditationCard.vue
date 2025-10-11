@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import ButtonIcon from '@/components/ButtonIcon.vue'
+import ButtonIcon from '@/components/button/ButtonIcon.vue'
 import IconStartMeditation from '@/components/icons/button/IconStartMeditation.vue'
 import type { IMeditations } from '@/interfaces/meditationCard.interface.ts'
 

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import InputLine from '@/components/InputLine.vue'
+import InputLine from '@/components/auth/InputLine.vue'
 import { useAttrs } from 'vue'
 
 // Чтобы стандартные атрибуты не передавались

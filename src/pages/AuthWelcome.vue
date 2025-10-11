@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import ButtonText from '@/components/ButtonText.vue'
+import ButtonText from '@/components/button/ButtonText.vue'
 import router from '@/router'
 
 function goLogin() {

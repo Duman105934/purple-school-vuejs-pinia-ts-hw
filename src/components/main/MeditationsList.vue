@@ -1,9 +1,9 @@
 <script lang="ts" setup>
-import MeditationCard from '@/components/MeditationCard.vue'
-import { useMeditationsList } from '@/stores/meditations.store.ts'
+import MeditationCard from '@/components/main/MeditationCard.vue'
+import { useMeditationsListStore } from '@/stores/meditations.store.ts'
 import { onMounted } from 'vue'
 
-const store = useMeditationsList()
+const store = useMeditationsListStore()
 
 onMounted(() => {
   store.getMeditationsList()
