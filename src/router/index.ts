@@ -32,12 +32,12 @@ const index: Array<RouteRecordRaw> = [
       {
         path: 'login',
         name: 'login',
-        component: () => import('@/pages/Login.vue'),
+        component: () => import('@/pages/AuthLogin.vue'),
       },
       {
         path: 'signup',
         name: 'signup',
-        component: () => import('@/pages/Signup.vue'),
+        component: () => import('@/pages/AuthSignUp.vue'),
       },
     ],
   },

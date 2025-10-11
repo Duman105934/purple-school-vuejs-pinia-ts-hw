@@ -25,7 +25,6 @@ function goLogin() {
 }
 
 h1 {
-  margin-top: 39px;
   font-size: 34px;
   font-weight: 700;
   text-align: center;

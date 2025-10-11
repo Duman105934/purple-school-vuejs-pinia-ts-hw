@@ -1,11 +1,11 @@
 <script lang="ts" setup>
-import IconLogo from '@/components/icons/IconLogo.vue'
+import IconLogo from '@/components/IconLogo.vue'
 </script>
 
 <template>
   <div class="auth">
     <div class="content">
-      <IconLogo />
+      <IconLogo class="icon-logo" />
       <RouterView />
     </div>
   </div>
@@ -24,6 +24,10 @@ import IconLogo from '@/components/icons/IconLogo.vue'
   content: '';
   background: url('/bg-img.png') center / cover no-repeat var(--color-background);
   inset: 0;
+}
+
+.icon-logo {
+  margin-bottom: 59px;
 }
 
 .content {
