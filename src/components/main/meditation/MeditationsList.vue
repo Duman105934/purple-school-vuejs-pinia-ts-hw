@@ -12,14 +12,14 @@ onMounted(() => {
 </script>
 
 <template>
-  <SideBar />
   <div class="meditation-cards">
     <MeditationCard
       v-for="item in store.meditationsList.data.meditations"
       :key="item.id"
+      :id="item.id"
+      :title="item.title"
       :description="item.description"
       :duration_min="item.duration_min"
-      :title="item.title"
     />
   </div>
 </template>

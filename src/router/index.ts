@@ -9,13 +9,25 @@ const index: Array<RouteRecordRaw> = [
     children: [
       {
         path: 'meditation',
-        name: 'meditation',
-        component: () => import('@/pages/MainMeditation.vue'),
+        component: () => import('@/pages/main/MainMeditationPage.vue'),
+        children: [
+          {
+            path: '',
+            name: 'meditation',
+            component: () => import('@/components/main/meditation/MainMeditation.vue'),
+          },
+          {
+            path: 'player/:id',
+            name: 'player',
+            component: () => import('@/components/main/meditation/MeditationPlayer.vue'),
+            props: route => ({ id: Number(route.params.id) }),
+          },
+        ],
       },
       {
         path: 'statistic',
         name: 'statistic',
-        component: () => import('../pages/MainStatistic.vue'),
+        component: () => import('../pages/main/MainStatistic.vue'),
       },
     ],
   },
@@ -27,17 +39,17 @@ const index: Array<RouteRecordRaw> = [
       {
         path: '',
         name: 'welcome',
-        component: () => import('@/pages/AuthWelcome.vue'),
+        component: () => import('@/pages/auth/AuthWelcome.vue'),
       },
       {
         path: 'login',
         name: 'login',
-        component: () => import('@/pages/AuthLogin.vue'),
+        component: () => import('@/pages/auth/AuthLogin.vue'),
       },
       {
         path: 'signup',
         name: 'signup',
-        component: () => import('@/pages/AuthSignUp.vue'),
+        component: () => import('@/pages/auth/AuthSignUp.vue'),
       },
     ],
   },
