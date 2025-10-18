@@ -1,0 +1,1 @@
+export type PlayStatusType = 'play' | 'pause' | 'complete' | 'backspace' | 'repeat' | ''

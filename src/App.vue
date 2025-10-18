@@ -1,13 +1,14 @@
-<script lang="ts" setup>
-import MeditationsList from '@/components/MeditationsList.vue'
-</script>
-
 <template>
-  <div>
-    <div>
-      <MeditationsList />
-    </div>
+  <div class="container">
+    <RouterView />
   </div>
 </template>
 
-<style scoped></style>
+<style scoped>
+.container {
+  max-width: 1280px;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+}
+</style>

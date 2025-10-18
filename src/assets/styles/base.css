@@ -2,7 +2,8 @@
 	--color-background       : #253334;
 	--color-card-text        : #000000;
 	--color-text             : #FFFFFF;
-	--color-text-transparent : rgba(255, 255, 255, 0.50);;
+	--color-text-transparent : rgba(255, 255, 255, 0.50);
+	scrollbar-gutter: stable; /* Зафиксировать место под скроллбар */
 }
 
 *,
@@ -13,13 +14,12 @@
 }
 
 body {
-	background              : var(--color-background);
-	color                   : var(--color-text);
-	font-family             : 'Alegreya', 'Alegreya Sans', sans-serif;
-	-webkit-font-smoothing  : antialiased;
-	margin                  : 0 auto;
-	max-width               : 1280px;
-	min-height              : 100vh;
-	-moz-osx-font-smoothing : grayscale;
-	text-rendering          : optimizeLegibility;
+	background: var(--color-background);
+	color: var(--color-text);
+	font-family: 'Alegreya', 'Alegreya Sans', sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	text-rendering: optimizeLegibility;
+	margin: 0;
+	min-height: 100vh;
 }

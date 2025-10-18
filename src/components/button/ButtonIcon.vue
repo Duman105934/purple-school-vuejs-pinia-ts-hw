@@ -2,10 +2,10 @@
 </script >
 
 <template>
-  <div class="button">
+  <button class="button">
     <span class="button-label"><slot/></span>
     <span class="button-icon"><slot name="button-icon"/></span>
-  </div>
+  </button>
 </template>
 
 <style scoped>

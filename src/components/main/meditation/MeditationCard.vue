@@ -1,23 +1,28 @@
 <script lang="ts" setup>
-import ButtonIcon from '@/components/ButtonIcon.vue'
+import ButtonIcon from '@/components/button/ButtonIcon.vue'
 import IconStartMeditation from '@/components/icons/button/IconStartMeditation.vue'
 import type { IMeditations } from '@/interfaces/meditationCard.interface.ts'
+import router from '@/router'
 
 const props = defineProps<IMeditations>()
+
+function goPlayer() {
+  router.push({ name: 'player', params: { id: props.id } })
+}
 </script>
 
 <template>
   <div class="meditation-card">
-    <strong>{{props.title}}</strong>
-    <span>{{props.description}}</span>
+    <strong>{{ props.title }}</strong>
+    <span>{{ props.description }}</span>
     <div class="meditation-card__bottom">
-      <ButtonIcon>
+      <ButtonIcon @click="goPlayer">
         Начать
         <template #button-icon>
           <IconStartMeditation />
         </template>
       </ButtonIcon>
-      <span>{{props.duration_min}} мин</span>
+      <span>{{ props.duration_min }} мин</span>
     </div>
   </div>
 </template>

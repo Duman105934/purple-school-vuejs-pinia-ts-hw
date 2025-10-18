@@ -1,3 +1,5 @@
+import type { ResponseStatus } from '@/interfaces/types/responseStatusType.ts'
+
 export interface IMeditations {
   id?: number
   created_at?: Date
@@ -6,8 +8,6 @@ export interface IMeditations {
   description: string
   duration_min: number
 }
-
-export type ResponseStatus = 'success' | 'error'
 
 export interface IMeditationsListResponse {
   data: {
