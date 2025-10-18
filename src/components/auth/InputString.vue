@@ -4,14 +4,15 @@ import { useAttrs } from 'vue'
 
 // Чтобы стандартные атрибуты не передавались
 // в обертку input их нужно пробросить ниже
-
 defineOptions({ inheritAttrs: false })
 const attrs = useAttrs()
+
+const data = defineModel<string>()
 </script>
 
 <template>
   <div class="input">
-    <input class="input-form" v-bind="attrs" />
+    <input v-model="data" class="input-form" v-bind="attrs" />
     <InputLine />
   </div>
 </template>
@@ -25,13 +26,13 @@ const attrs = useAttrs()
 }
 
 .input-form {
+  padding: 0;
   font-size: 18px;
   font-weight: 400;
   color: #bec2c2;
   border: none;
   outline: none;
   background: none;
-  padding: 0;
 }
 
 .input-form::placeholder {

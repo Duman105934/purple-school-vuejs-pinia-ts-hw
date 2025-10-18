@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import router from '@/router'
 import ButtonText from '@/components/button/ButtonText.vue'
-import InputForm from '@/components/auth/InputForm.vue'
+import InputString from '@/components/auth/InputString.vue'
 
 function goMain() {
   router.push({ name: 'main' })
@@ -14,9 +14,9 @@ function goLogin() {
 
 <template>
   <div class="login">
-    <InputForm placeholder="Электронная почта" type="email"/>
-    <InputForm placeholder="Имя" />
-    <InputForm placeholder="Пароль" />
+    <InputString placeholder="Электронная почта" type="email"/>
+    <InputString placeholder="Имя" />
+    <InputString placeholder="Пароль" />
     <ButtonText @click="goMain">Создать аккаунт</ButtonText>
     <button @click="goLogin">У вас уже есть аккаунт?<br />Авторизоваться</button>
   </div>
