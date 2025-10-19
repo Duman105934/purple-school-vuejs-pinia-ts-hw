@@ -2,10 +2,10 @@ import { defineStore } from 'pinia'
 import { computed, ref } from 'vue'
 import { API_ROUTES, client } from '@/api.ts'
 import type {
-  IApiEnvelope,
   ILoginResponse,
-  IRegistrationResponse,
-} from '@/interfaces/LoginResponse.interface.ts'
+} from '@/interfaces/loginResponse.interface.ts'
+import type { IApiEnvelope } from '@/interfaces/apiEnvelop.interface.ts'
+import type { IRegistrationResponse } from '@/interfaces/registrationResponse.interface.ts'
 
 // Наименования ключа в localstorage
 const TOKEN_STORE_KEY = 'token_store'
