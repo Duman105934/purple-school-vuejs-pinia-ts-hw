@@ -1,12 +1,17 @@
 import { defineStore } from 'pinia'
 import { computed, ref } from 'vue'
 import { API_ROUTES, client } from '@/api.ts'
-import type { IApiEnvelope, ILoginResponse } from '@/interfaces/LoginResponse.interface.ts'
+import type {
+  IApiEnvelope,
+  ILoginResponse,
+  IRegistrationResponse,
+} from '@/interfaces/LoginResponse.interface.ts'
 
 // Наименования ключа в localstorage
 const TOKEN_STORE_KEY = 'token_store'
 
 export const useAuthStore = defineStore('auth', () => {
+  //-- LOGIN --//
   const token = ref<string>()
   const initialValue = localStorage.getItem(TOKEN_STORE_KEY)
 
@@ -35,5 +40,20 @@ export const useAuthStore = defineStore('auth', () => {
     setToken(data.data.token)
   }
 
-  return { getToken, login, clearToken }
+  //-- REGISTRATION --//
+  async function registration(email: string, username: string, password: string) {
+    const { data } = await client().post<IApiEnvelope<IRegistrationResponse>>(
+      API_ROUTES.auth.register,
+      {
+        email,
+        username,
+        password,
+      },
+    )
+    if (data.status == 'success') {
+      await login(username, password)
+    }
+  }
+
+  return { getToken, login, clearToken, registration }
 })

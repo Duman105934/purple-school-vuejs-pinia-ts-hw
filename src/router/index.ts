@@ -81,7 +81,7 @@ router.beforeEach((to) => {
 
   // Если не авторизован или не публичная страница
   if (!isAuthed && !isPublic) {
-    return { name: 'login' }
+    return { name: 'welcome' }
   }
 })
 

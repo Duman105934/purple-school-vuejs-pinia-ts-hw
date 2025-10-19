@@ -13,7 +13,7 @@ watch(
   () => authStore.getToken,
   () => {
     if (authStore.getToken) {
-      router.push({ name: 'main' })
+      router.push({ name: 'meditation' })
     }
   },
 )
@@ -26,7 +26,7 @@ function onSubmit(event: Event) {
   }
   authStore.login(form.value.username, form.value.password)
   // Сброс формы авторизации
-  // form.value = {}
+  form.value = {}
 }
 
 function goSignup() {
