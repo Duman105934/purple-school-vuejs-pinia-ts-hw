@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { IFeelingIcon } from '@/interfaces/feelingIcon.interface.ts'
+import type { IFeelingIcon } from '@/interfaces/feeling.interface.ts'
 
 const { icon, label, isActive } = defineProps<IFeelingIcon>()
 const emit = defineEmits<{

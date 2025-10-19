@@ -1,10 +1,32 @@
 <script lang="ts" setup>
-import router from '@/router'
 import ButtonText from '@/components/button/ButtonText.vue'
-import InputForm from '@/components/auth/InputForm.vue'
+import InputString from '@/components/auth/InputString.vue'
+import { ref, watch } from 'vue'
+import { useAuthStore } from '@/stores/auth.store.ts'
+import { useRouter } from 'vue-router'
 
-function goMain() {
-  router.push({ name: 'main' })
+const form = ref<{ username?: string; password?: string }>({})
+const authStore = useAuthStore()
+const router = useRouter()
+
+watch(
+  () => authStore.getToken,
+  () => {
+    if (authStore.getToken) {
+      router.push({ name: 'meditation' })
+    }
+  },
+)
+
+function onSubmit(event: Event) {
+  // После submit обновить страницу
+  event.preventDefault()
+  if (!form.value.username || !form.value.password) {
+    return
+  }
+  authStore.login(form.value.username, form.value.password)
+  // Сброс формы авторизации
+  form.value = {}
 }
 
 function goSignup() {
@@ -14,10 +36,12 @@ function goSignup() {
 
 <template>
   <div class="login">
-    <InputForm placeholder="Имя пользователя" />
-    <InputForm placeholder="Пароль" />
-    <ButtonText @click="goMain">Войти в приложение</ButtonText>
-    <button @click="goSignup">У вас нет аккаунт?<br />Создать новый аккаунт</button>
+    <form class="login-form" @submit="onSubmit">
+      <InputString v-model="form.username" placeholder="Имя пользователя" />
+      <InputString v-model="form.password" placeholder="Пароль" type="password" />
+      <ButtonText type="submit">Войти в приложение</ButtonText>
+      <button @click="goSignup">У вас нет аккаунт?<br />Создать новый аккаунт</button>
+    </form>
   </div>
 </template>
 

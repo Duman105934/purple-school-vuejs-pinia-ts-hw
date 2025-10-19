@@ -1,8 +1,7 @@
 import { computed, ref } from 'vue'
 import { defineStore } from 'pinia'
-import { API_ROUTES, http } from '@/api.ts'
+import { API_ROUTES, client } from '@/api.ts'
 import type { IStatCardStyle, IStatsDataResponse } from '@/interfaces/stats.interface.ts'
-import { bearer_token } from '../router/bearer_token.ts'
 
 export const useStatisticStore = defineStore('statistic', () => {
   const statCardStyle = ref<IStatCardStyle[]>([
@@ -52,11 +51,7 @@ export const useStatisticStore = defineStore('statistic', () => {
   })
 
   async function getStatsData() {
-    const { data } = await http.get<IStatsDataResponse>(API_ROUTES.statistic, {
-      headers: {
-        Authorization: `Bearer ${bearer_token}`,
-      },
-    })
+    const { data } = await client().get<IStatsDataResponse>(API_ROUTES.statistic)
     statsDataResponse.value = data
   }
 

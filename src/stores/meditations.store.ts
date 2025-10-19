@@ -1,7 +1,7 @@
 import { ref } from 'vue'
 import { defineStore } from 'pinia'
 import type { IMeditationsListResponse } from '@/interfaces/meditationCard.interface.ts'
-import { API_ROUTES, http } from '@/api.ts'
+import { API_ROUTES, client } from '@/api.ts'
 import type { IPlayer } from '@/interfaces/player.interface.ts'
 
 export const useMeditationsListStore = defineStore('meditationList', () => {
@@ -13,7 +13,7 @@ export const useMeditationsListStore = defineStore('meditationList', () => {
   })
 
   async function getMeditationsList() {
-    const { data } = await http.get<IMeditationsListResponse>(API_ROUTES.meditations)
+    const { data } = await client().get<IMeditationsListResponse>(API_ROUTES.meditations)
     meditationsList.value = data
   }
 

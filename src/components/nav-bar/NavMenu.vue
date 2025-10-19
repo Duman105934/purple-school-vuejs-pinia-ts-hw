@@ -2,6 +2,16 @@
 import IconMeditation from '@/components/icons/navbar/IconMeditation.vue'
 import IconExit from '@/components/icons/navbar/IconExit.vue'
 import IconStatistic from '@/components/icons/navbar/IconStatistic.vue'
+import { useAuthStore } from '@/stores/auth.store.ts'
+import { useRouter } from 'vue-router'
+
+const authStore = useAuthStore()
+const router = useRouter()
+
+function logout() {
+  authStore.clearToken()
+  router.push({ name: 'welcome' })
+}
 </script>
 
 <template>
@@ -25,10 +35,10 @@ import IconStatistic from '@/components/icons/navbar/IconStatistic.vue'
     <li aria-hidden="true" class="menu-sep"></li>
 
     <li class="menu-item">
-      <RouterLink :to="{ name: 'auth' }" active-class="active" class="menu-link">
+      <div :active-class="{ active: 'active' }" class="menu-link" @click="logout">
         <IconExit />
         <span>Выход</span>
-      </RouterLink>
+      </div>
     </li>
   </ul>
 </template>

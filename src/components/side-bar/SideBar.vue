@@ -1,5 +1,13 @@
 <script lang="ts" setup>
 import FeelingIconList from '@/components/side-bar/FeelingIconList.vue'
+import { useProfileStore } from '@/stores/profile.store.ts'
+import { onMounted } from 'vue'
+
+const profileStore = useProfileStore()
+
+onMounted(()=> {
+  profileStore.getProfile()
+})
 </script>
 
 <template>
@@ -8,7 +16,7 @@ import FeelingIconList from '@/components/side-bar/FeelingIconList.vue'
       <img alt="Автар пользователя" src="../../../public/avatar.png" />
     </div>
     <div class="sidebar-title">
-      <h1>Добро пожаловать, {{ 'Наталья' }}</h1>
+      <h1>Добро пожаловать, <strong>{{ profileStore.profile?.user.username }}</strong></h1>
       <span>Как вы сегодня себя чувствуете?</span>
     </div>
     <FeelingIconList class="sidebar-icons" />
