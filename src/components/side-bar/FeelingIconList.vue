@@ -3,8 +3,8 @@ import FeelingIcon from '@/components/side-bar/FeelingIcon.vue'
 import { useFeelingStore } from '@/stores/feeling.store.ts'
 
 const store = useFeelingStore()
-function selectFeelingIcon(label: string) {
-  store.setActive(label)
+function selectFeelingIcon(label: string, alias: string) {
+  store.setActive(label, alias)
 }
 </script>
 
@@ -16,7 +16,7 @@ function selectFeelingIcon(label: string) {
       :icon="item.icon"
       :is-active="item.isActive"
       :label="item.label"
-      @select="selectFeelingIcon(item.label)"
+      @select="selectFeelingIcon(item.label, item.alias)"
     />
   </div>
 </template>
